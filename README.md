@@ -1,3 +1,3 @@
 # My First PR
 
-This is a test projekt.
+This is a test project.
